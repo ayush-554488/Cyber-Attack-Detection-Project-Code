@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="/static/styles.css">
+    <title>Cyber Threat Detection</title>
+</head>
+<body>
+
+    <div class="container">
+        <centre><img src="https://i.ibb.co/CPzQZCj/Gj-TWWoj-TQRKGEFPa5-Lp9-IQ.webp" width="880"></centre> 
+
+        <h1>Cyber Threat Detection</h1>
+        <form action="/predict" method="POST">
+            <label>Flow Duration:</label>
+            <input type="number" step="0.01" name="flow_duration" required>
+            
+            <label>Total Forward Packets:</label>
+            <input type="number" name="total_fwd_packets" required>
+            
+            <label>Total Backward Packets:</label>
+            <input type="number" name="total_backward_packets" required>
+            
+            <label>Total Length of Forward Packets:</label>
+            <input type="number" step="0.01" name="total_length_fwd" required>
+            
+            <label>Forward Packet Length Max:</label>
+            <input type="number" step="0.01" name="fwd_packet_max" required>
+            
+            <label>Idle Mean:</label>
+            <input type="number" step="0.01" name="idle_mean" required>
+            
+            <button type="submit">Detect</button>
+        </form>
+    </div>
+</body>
+</html>
